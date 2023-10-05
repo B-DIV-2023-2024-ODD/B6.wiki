@@ -19,8 +19,22 @@ A   company named “YZ”, is in need of automatic cleaner for the factory   fl
 4 | Materials to be used | Materials used to build , must be   non toxic and light , weight  and   easily available
 5 | No. of scrubs used | 4 to 5 scrubs should be used per machine |   | 
 ### 1.3 Identifying client`s Objectives
-|SI NO.|   Objectives  | 
-|----|------|-----|----|
+|si no.|objectives|
+|------|----------|
+|1| Machine should be semi automatic|
+|2|Machine Should be portable |
+|3|Machine should be hygienic|
+|4|Machine should be user friendly |
+
+
+
+
+
+
+
+
+
+
 
 
 
