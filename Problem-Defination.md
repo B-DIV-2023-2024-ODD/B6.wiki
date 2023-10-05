@@ -6,10 +6,11 @@ A   company named “YZ”, is in need of automatic cleaner for the factory   fl
 1 | Once the machine   arrives,how quickly can we use it ? | Within 10 seconds we   can use it |   |Yes| 
 2 | what amount of water   does it need to clean the floor? | 25 L  |   | Yes  |  
 3 | Weather the machine   is automatic or semi-automatic | Automatic | Yes |   |  
-4 | What should be the   price of the machine ? | 1,50,000 Rs|   |  Yes | 
+4 | What should be the   price of the machine ? | 25,000 Rs|   |  Yes | 
 5 | What shoul be the   shape of the machine? | Circular | Yes |   |  
 6 | Which battery is used   in the machine? | Lithium-Ion | Yes |   |  
-7 | What should be the   battery capacity of the machine? | 220V |   |  Yes |  
+7 | What should be the   battery capacity of the machine? | 220V |   |  Yes |
+8 | How machine will indicate about its completion of work ?|Through Alert alarming|
 ### 1.2 Basic Survey and Requirement
 |sl.No|Observation from Survey|Requirements|
 |-----|-----------------------|------------|
@@ -25,7 +26,17 @@ A   company named “YZ”, is in need of automatic cleaner for the factory   fl
 |2|Machine should have the shape of circle |
 |3|Lithium ion battery should be used in machine | 
 ### Problem definition version  1.1
-Design a automatic floor cleaning machine.
+Design a automatic floor cleaning machine. The shape of the machine should be circle, in order to clean every corner. Lithium -ion battery should be used in machine.
+### 1.4 Identify Constraints
+|SI NO.|Constraints|
+|------|-----------|
+|1|Machine should work within 5 seconds once it arrives|
+|2|About 25L water should require for this machine to clean the floor |
+|3|Price of the machine is to be around 25,000|
+|4|The battery capacity of machine should be of 220 V|
+### Problem definition version 1.2
+Design a automatic floor cleaning machine. The shape of the machine should be circle, in order to clean every corner. Lithium -ion battery should be used in machine. It should work within 5 seconds once it arrives. About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220 V.
+
 
 
 
