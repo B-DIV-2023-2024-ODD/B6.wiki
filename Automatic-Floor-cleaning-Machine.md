@@ -2,7 +2,7 @@
 |Sl.No|Question|Answer|Objective|Constraints|Functions|
 |-----|--------|------|---------|-----------|---------|
 1 | Once the machine   arrives,how quickly can we use it ? | Within 10 seconds we   can use it |   |   | Yes
-2 | what amount of water   does it need to clean the floor? |   |   |   |  
+2 | what amount of water   does it need to clean the floor? | 25 L  |   | Yes  |  
 3 | Weather the machine   is automatic or semi-automatic | Automatic | Yes |   |  
 4 | What should be the   price of the machine ? | 1,50,000 |   |   | Yes
 5 | What shoul be the   shape of the machine? | Circular | Yes |   |  
