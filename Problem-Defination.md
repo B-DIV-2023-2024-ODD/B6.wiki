@@ -10,7 +10,7 @@ A   company named “YZ”, is in need of automatic cleaner for the factory   fl
 5 | What shoul be the   shape of the machine? | Circular | Yes |   |  
 6 | Which battery is used   in the machine? | Lithium-Ion | Yes |   |  
 7 | What should be the   battery capacity of the machine? | 220V |   |  Yes |
-8 | How machine will indicate about its completion of work ?|Through Alert alarming|
+8 | How machine will indicate about its completion of work ?|Through Alert alarming| | |Yes
 ### 1.2 Basic Survey and Requirement
 |sl.No|Observation from Survey|Requirements|
 |-----|-----------------------|------------|
