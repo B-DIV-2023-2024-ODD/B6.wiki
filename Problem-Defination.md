@@ -22,9 +22,10 @@ A   company named “YZ”, is in need of automatic cleaner for the factory   fl
 |si no.|objectives|
 |------|----------|
 |1| Machine should be semi automatic|
-|2|Machine Should be portable |
-|3|Machine should be hygienic|
-|4|Machine should be user friendly |
+|2|Machine should have the shape of circle |
+|3|Lithium ion battery should be used in machine | 
+### Problem definition version  1.1
+Design a automatic floor cleaning machine.
 
 
 
