@@ -11,7 +11,7 @@ A   company named “YZ”, is in need of automatic cleaner for the factory   fl
 6 | Which battery is used   in the machine? | Lithium-Ion | Yes |   |  
 7 | What should be the   battery capacity of the machine? | 220V |   |  Yes |
 8 | How machine will indicate about its completion of work ?|Through Alert alarming| | |Yes
-9 |Can they clean floors even when we are not at home?|they can be programmed to operate on schedule| | |Yes
+9 |Can they clean floors even when we are not at home?|They can be programmed to operate on schedule| | |Yes
 ### 1.2 Basic Survey and Requirement
 |sl.No|Observation from Survey|Requirements|
 |-----|-----------------------|------------|
