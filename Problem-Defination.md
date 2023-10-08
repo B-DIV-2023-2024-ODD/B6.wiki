@@ -48,6 +48,29 @@ Design a automatic floor cleaning machine. The shape of the machine should be ci
 ## 2.1 Establishing Functions
 ### Table 1 : List of identified functions 
 |SI NO.|Functions from users perspective|Functions from designer perspective|
+1 | Efficient Cleaning | Cleaning Mechanism
+-- | -- | --
+2 | Time-Saving | Navigation and Mapping
+3 | Convenience | Navigation and Mapping
+4 | Customizable Cleaning Modes: | User Interface
+5 | Programmable Cleaning Schedule | Customizable Cleaning Modes
+6 | Remote Control and Smartphone Apps | Scheduled Cleaning
+7 | Automated Charging | Automatic Charging and Docking
+8 | Dirt and Debris Detection | Obstacle Detection and Avoidance
+9 | Noise Reduction | Noise Reduction
+10 | Maintenance Alerts | Dirt and Debris Detection
+11 | Compatibility with Smart Home Systems: | Maintenance Alerts
+12 | Improved Air Quality | Durability and Robustness
+13 | Mapping and Navigation | Smart Home Integration
+14 | Pet-Friendly | Compact and Sleek Design
+15 | Energy Efficiency | Cost-Effective Manufacturing
+
+
+
+</body>
+
+</html>
+
 
 
 
