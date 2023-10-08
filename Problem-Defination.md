@@ -11,7 +11,7 @@ A   company named “YZ”, is in need of automatic cleaner for the factory   fl
 6 | Which battery is used   in the machine? | Lithium-Ion | Yes |   |  
 7 | What should be the   battery capacity of the machine? | 220V |   |  Yes |
 8 | How machine will indicate about its completion of work ?|Through Alert alarming| | |Yes
-9 |Can they clean floors even when we are not at home?|they can be programmed to operate on shedule| | |Yes
+9 |Can they clean floors even when we are not at home?|they can be programmed to operate on schedule| | |Yes
 ### 1.2 Basic Survey and Requirement
 |sl.No|Observation from Survey|Requirements|
 |-----|-----------------------|------------|
@@ -37,6 +37,14 @@ Design a automatic floor cleaning machine. The shape of the machine should be ci
 |4|The battery capacity of machine should be of 220 V|
 ### Problem definition version 1.2
 Design a automatic floor cleaning machine. The shape of the machine should be circle, in order to clean every corner. Lithium -ion battery should be used in machine. It should work within 5 seconds once it arrives. About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220 V.
+### 1.5 Establish Functions
+|SI No.|Functions|
+|------|---------|
+|1|Machine should indicate about its completion of work through alerting an alarming|
+|2|They will clean floors even when we are not at home through by operating the schedule||  
+### Problem definition version 1.3
+Design a automatic floor cleaning machine. The shape of the machine should be circle, in order to clean every corner. Lithium- ion battery should be used in machine. It should work within 5 second once it arrives. About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220V. Machine should indicate about its completion of work through alerting an alarming. They will clean floors even when we are not at home through by operating the schedule.
+
 
 
 
