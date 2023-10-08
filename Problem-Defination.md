@@ -1,4 +1,4 @@
-# Need statements
+# 1 Need statements
 A   company named “YZ”, is in need of automatic cleaner for the factory   floor
 ## 1.1 Question And Answer
 |Sl.No|Question|Answer|Objective|Constraints|Functions|
@@ -44,6 +44,10 @@ Design a automatic floor cleaning machine. The shape of the machine should be ci
 |2|They will clean floors even when we are not at home through by operating the schedule||  
 ### Problem definition version 1.3
 Design a automatic floor cleaning machine. The shape of the machine should be circle, in order to clean every corner. Lithium- ion battery should be used in machine. It should work within 5 second once it arrives. About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220V. Machine should indicate about its completion of work through alerting an alarming. They will clean floors even when we are not at home through by operating the schedule.
+# 2 Conceptual Design and Product Architecture
+## 2.1 Establishing Functions
+### Table 1 : List of identified functions 
+|SI NO.|Functions from users perspective|Functions from designer perspective|
 
 
 
