@@ -7,7 +7,7 @@ A   company named “YZ”, is in need of automatic cleaner for the factory   fl
 2 | what amount of water   does it need to clean the floor? | 25 L  |   | Yes  |  
 3 | Weather the machine   is automatic or semi-automatic | Automatic | Yes |   |  
 4 | What should be the   price of the machine ? | 25,000 Rs|   |  Yes | 
-5 | What shoul be the   shape of the machine? | Circular | Yes |   |  
+5 | What should be the   shape of the machine? | quadrilateral | Yes |   |  
 6 | Which battery is used   in the machine? | Lithium-Ion | Yes |   |  
 7 | What should be the   battery capacity of the machine? | 220V |   |  Yes |
 8 | How machine will indicate about its completion of work ?|Through Alert alarming| | |Yes
@@ -19,31 +19,31 @@ A   company named “YZ”, is in need of automatic cleaner for the factory   fl
 2 | No. of operations | Machine should be work for atleast 5 to 6 hours |   |  
 3 | Cost | Machine should be built with minium budget |   |  
 4 | Materials to be used | Materials used to build , must be   non toxic and light weight  and   easily available
-5 | No. of scrubs used | 4 to 5 scrubs should be used per machine |   | 
+5 | No. of scrubber used | 4 to 5 scrubber should be used per machine |   | 
 ### 1.3 Identifying client`s Objectives
 |si no.|objectives|
 |------|----------|
-|1| Machine should be semi automatic|
-|2|Machine should have the shape of circle |
-|3|Lithium ion battery should be used in machine | 
+|1| Machine should be  automatic|
+|2|Machine should have the shape of quadrilateral |
+|3|DC motor should be used in the machine| 
 ### Problem definition version  1.1
-Design a automatic floor cleaning machine. The shape of the machine should be circle, in order to clean every corner. Lithium -ion battery should be used in machine.
+Design a automatic floor cleaning machine. The shape of the machine should be quadrilateral , in order to clean every corner. DC motor be used in machine.
 ### 1.4 Identify Constraints
 |SI NO.|Constraints|
 |------|-----------|
-|1|Machine should work within 5 seconds once it arrives|
+|1|Machine should have the capacity to clean per floor within 3 minutes|
 |2|About 25L water should require for this machine to clean the floor |
 |3|Price of the machine is to be around 25,000|
 |4|The battery capacity of machine should be of 220 V|
 ### Problem definition version 1.2
-Design a automatic floor cleaning machine. The shape of the machine should be circle, in order to clean every corner. Lithium -ion battery should be used in machine. It should work within 5 seconds once it arrives. About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220 V.
+Design a automatic floor cleaning machine. The shape of the machine should be quadrilateral, in order to clean every corner.  DC motor be used in machine.Machine should have the capacity to clean per floor within 3 minutes . About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220 V.
 ### 1.5 Establish Functions
 |SI No.|Functions|
 |------|---------|
 |1|Machine should indicate about its completion of work through alerting an alarming|
 |2|They will clean floors even when we are not at home through by operating the schedule||  
 ### Problem definition version 1.3
-Design a automatic floor cleaning machine. The shape of the machine should be circle, in order to clean every corner. Lithium- ion battery should be used in machine. It should work within 5 second once it arrives. About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220V. Machine should indicate about its completion of work through alerting an alarming. They will clean floors even when we are not at home through by operating the schedule.
+Design a automatic floor cleaning machine. The shape of the machine should be quadrilateral , in order to clean every corner.  DC motor should be used in machine..Machine should have the capacity to clean per floor within 3 minutes . About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220V. Machine should indicate about its completion of work through alerting an alarming. They will clean floors even when we are not at home through by operating the schedule.
 # 2 Conceptual Design and Product Architecture
 ## 2.1 Establishing Functions
 ### Table 1 : List of identified functions 
