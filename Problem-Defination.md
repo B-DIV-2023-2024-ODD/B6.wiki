@@ -18,7 +18,7 @@ A   company named “YZ”, is in need of automatic cleaner for the factory   fl
 1 | weight of the machine | It should be easy to carry and   transportable |   |  
 2 | No. of operations | Machine should be work for atleast 5 to 6 hours |   |  
 3 | Cost | Machine should be built with minium budget |   |  
-4 | Materials to be used | Materials used to build , must be   non toxic and light , weight  and   easily available
+4 | Materials to be used | Materials used to build , must be   non toxic and light weight  and   easily available
 5 | No. of scrubs used | 4 to 5 scrubs should be used per machine |   | 
 ### 1.3 Identifying client`s Objectives
 |si no.|objectives|
