@@ -12,6 +12,8 @@ A   company named “YZ”, is in need of automatic cleaner for the factory   fl
 7 | What should be the   battery capacity of the machine? | 220V |   |  Yes |
 8 | How machine will indicate about its completion of work ?|Through Alert alarming| | |Yes
 9 |Can they clean floors even when we are not at home?|They can be programmed to operate on schedule| | |Yes
+10|How we can control machine ?|Through mobile apps or remote control| | |Yes|
+11|How it will detect durt and debris?|Through sensors| | |Yes|
 ### 1.2 Basic Survey and Requirement
 |sl.No|Observation from Survey|Requirements|
 |-----|-----------------------|------------|
@@ -41,9 +43,12 @@ Design a automatic floor cleaning machine. The shape of the machine should be qu
 |SI No.|Functions|
 |------|---------|
 |1|Machine should indicate about its completion of work through alerting an alarming|
-|2|They will clean floors even when we are not at home through by operating the schedule||  
+|2|They will clean floors even when we are not at home through by operating the schedule|| 
+|3|It should detect durt and debris while cleaning|
+|4|It should have the capacity of automatic charging|
+|5|We can control machine through remotes and smartphone apps| 
 ### Problem definition version 1.3
-Design a automatic floor cleaning machine. The shape of the machine should be quadrilateral , in order to clean every corner.  DC motor should be used in machine..Machine should have the capacity to clean per floor within 3 minutes . About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220V. Machine should indicate about its completion of work through alerting an alarming. They will clean floors even when we are not at home through by operating the schedule.
+Design a automatic floor cleaning machine. The shape of the machine should be quadrilateral , in order to clean every corner.  DC motor should be used in machine..Machine should have the capacity to clean per floor within 3 minutes . About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220V. Machine should indicate about its completion of work through alerting an alarming. They will clean floors even when we are not at home through by operating the schedule.It should detect durt and debris while cleaning.It should have the capacity of automatic charging.We can control machine through remotes and smartphone apps
 # 2 Conceptual Design and Product Architecture
 ## 2.1 Establishing Functions
 ### Table 1 : List of identified functions 
@@ -67,9 +72,7 @@ Design a automatic floor cleaning machine. The shape of the machine should be qu
 
 
 
-</body>
 
-</html>
 
 
 
