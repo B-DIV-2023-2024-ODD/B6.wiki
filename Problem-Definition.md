@@ -69,6 +69,9 @@ Design a automatic floor cleaning machine. The shape of the machine should be qu
 13 | Mapping and Navigation | Smart Home Integration
 14 | Pet-Friendly | Compact and Sleek Design
 15 | Energy Efficiency | Cost-Effective Manufacturing
+## 2.2 Morphological chart
+### 2.3 Function tree
+![image](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/be0e2673-7e1b-4248-8ff6-f570b210188e)
 
 
 
