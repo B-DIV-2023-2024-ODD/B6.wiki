@@ -78,6 +78,8 @@ Design a automatic floor cleaning machine. The shape of the machine should be qu
 1. Cleaning unit
 2. Sensing unit
 ### 2.5 Establishing means : Morphological chart
+![Screenshot (12)](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/82fc82a9-72e5-4687-905c-903beb070748)
+
 
 
 
