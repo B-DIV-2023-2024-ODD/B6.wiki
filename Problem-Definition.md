@@ -71,8 +71,7 @@ Design a automatic floor cleaning machine. The shape of the machine should be qu
 15 | Energy Efficiency | Cost-Effective Manufacturing
 ## 2.2 Morphological chart
 ### 2.3 Function tree
-![image](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/be0e2673-7e1b-4248-8ff6-f570b210188e)
-
+![Screenshot (10)](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/afc8a18a-0c0b-4c5a-af82-e98813532287)
 
 
 
