@@ -72,6 +72,13 @@ Design a automatic floor cleaning machine. The shape of the machine should be qu
 ## 2.2 Morphological chart
 ### 2.3 Function tree
 ![Screenshot (10)](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/afc8a18a-0c0b-4c5a-af82-e98813532287)
+### 2.4 Function clustering
+![Screenshot (11)](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/a980cbd1-355d-4f80-b03f-8b6986280f91)
+### 2.5 Sub system identified
+1. Cleaning unit
+2. Sensing unit
+### 2.5 Establishing means : Morphological chart
+
 
 
 
