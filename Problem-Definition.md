@@ -79,6 +79,15 @@ Design a automatic floor cleaning machine. The shape of the machine should be qu
 2. Sensing unit
 ### 2.5 Establishing means : Morphological chart
 ![Screenshot (12)](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/82fc82a9-72e5-4687-905c-903beb070748)
+###  2.6 Concept Generation
+## 2.61 Concept 1
+![WhatsApp Image 2023-10-20 at 20 27 34_81b82c70](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/b7e4e517-88de-4d42-94e4-4eeae505ac7f)
+f847c5adb)
+## 2.62 Concept 2
+![WhatsApp Image 2023-10-20 at 20 27 35_89c270db](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/6789c7a2-dfbc-4cc2-9fb4-da0b18f197d0)
+## 2.63 Concept 3
+![WhatsApp Image 2023-10-19 at 13 15 07_c15fcb63](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/29c008ce-1cd3-4a2c-8b83-6befae0a756e)
+
 
 
 
