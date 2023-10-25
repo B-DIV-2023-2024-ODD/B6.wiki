@@ -1,9 +1,9 @@
 # 1 Need statements
-A   company named “YZ”, is in need of automatic cleaner for the factory   floor
+A company named “YZ”, is in need of automatic cleaner for the factory floor
 ## 1.1 Question And Answer
 |Sl.No|Question|Answer|Objective|Constraints|Functions|
 |-----|--------|------|---------|-----------|---------|
-1 | Once the machine   arrives,how quickly can we use it ? | Within 10 seconds we   can use it |   |Yes| 
+1 |   Once the machine   arrives,how quickly can we use it ? | Within 10 seconds we   can use it |   |Yes| 
 2 | what amount of water   does it need to clean the floor? | 25 L  |   | Yes  |  
 3 | Weather the machine   is automatic or semi-automatic | Automatic | Yes |   |  
 4 | What should be the   price of the machine ? | 25,000 Rs|   |  Yes | 
@@ -66,7 +66,7 @@ Design a automatic floor cleaning machine. The shape of the machine should be qu
 10 | Maintenance Alerts | Dirt and Debris Detection
 11 | Compatibility with Smart Home Systems: | Maintenance Alerts
 12 | Improved Air Quality | Durability and Robustness
-13 | Mapping and Navigation | Smart Home Integration
+13 | Mapping and Navigation | Durability and Robustness
 14 | Pet-Friendly | Compact and Sleek Design
 15 | Energy Efficiency | Cost-Effective Manufacturing
 ## 2.2 Morphological chart
