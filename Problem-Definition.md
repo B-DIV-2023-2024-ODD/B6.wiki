@@ -3,17 +3,16 @@ A company named “YZ”, is in need of automatic cleaner for the factory floor
 ## 1.1 Question And Answer
 |Sl.No|Question|Answer|Objective|Constraints|Functions|
 |-----|--------|------|---------|-----------|---------|
-1 |   Once the machine   arrives,how quickly can we use it ? | Within 10 seconds we   can use it |   |Yes| 
-2 | what amount of water   does it need to clean the floor? | 25 L  |   | Yes  |  
-3 | Weather the machine   is automatic or semi-automatic | Automatic | Yes |   |  
-4 | What should be the   price of the machine ? | 25,000 Rs|   |  Yes | 
-5 | What should be the   shape of the machine? | quadrilateral | Yes |   |  
-6 | Which battery is used   in the machine? | Lithium-Ion | Yes |   |  
-7 | What should be the   battery capacity of the machine? | 220V |   |  Yes |
-8 | How machine will indicate about its completion of work ?|Through Alert alarming| | |Yes
-9 |Can they clean floors even when we are not at home?|They can be programmed to operate on schedule| | |Yes
-10|How we can control machine ?|Through mobile apps or remote control| | |Yes|
-11|How it will detect durt and debris?|Through sensors| | |Yes|
+1 |   Once the machine   arrives,how quickly can we use it ? | Within 10 seconds we   can use it |   |Yes|   
+2 | Weather the machine   is automatic or semi-automatic | Automatic | Yes |   |  
+3 | What should be the   price of the machine ? | 3000 Rs|   |  Yes | 
+4 | What should be the   shape of the machine? | quadrilateral | Yes |   |  
+5 | Which battery is used   in the machine? | Lithium-Ion | Yes |   |  
+6 | What should be the   battery capacity of the machine? | 12V |   |  Yes |
+7 | How machine will indicate about its completion of work ?|Through Alert alarming| | |Yes
+8 |Can they clean floors even when we are not at home?|They can be programmed to operate on schedule| | |Yes
+9|How we can control machine ?|Through mobile apps or remote control| | |Yes|
+10|How it will detect durt and debris?|Through sensors| | |Yes|
 ### 1.2 Basic Survey and Requirement
 |sl.No|Observation from Survey|Requirements|
 |-----|-----------------------|------------|
