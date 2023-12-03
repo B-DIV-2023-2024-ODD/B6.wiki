@@ -12,7 +12,7 @@ A company named “YZ”, is in need of automatic cleaner for the factory floor
 7 | How machine will indicate about its completion of work ?|Through Alert alarming| | |Yes
 8 |Can they clean floors even when we are not at home?|They can be programmed to operate on schedule| | |Yes
 9|How we can control machine ?|Through mobile apps or remote control| | |Yes|
-10|How it will detect durt and debris?|Through sensors| | |Yes|
+10|How it will detect durt and debris?|Through ultrasonic sensors| | |Yes|
 ### 1.2 Basic Survey and Requirement
 |sl.No|Observation from Survey|Requirements|
 |-----|-----------------------|------------|
@@ -20,7 +20,7 @@ A company named “YZ”, is in need of automatic cleaner for the factory floor
 2 | No. of operations | Machine should be work for atleast 5 to 6 hours |   |  
 3 | Cost | Machine should be built with minium budget |   |  
 4 | Materials to be used | Materials used to build , must be   non toxic and light weight  and   easily available
-5 | No. of scrubber used | 4 to 5 scrubber should be used per machine |   | 
+5 | No. of scrubber used | 2 to 3 scrubber should be used per machine |   | 
 ### 1.3 Identifying client`s Objectives
 |si no.|objectives|
 |------|----------|
@@ -33,11 +33,10 @@ Design a automatic floor cleaning machine. The shape of the machine should be qu
 |SI NO.|Constraints|
 |------|-----------|
 |1|Machine should have the capacity to clean per floor within 3 minutes|
-|2|About 25L water should require for this machine to clean the floor |
-|3|Price of the machine is to be around 25,000|
-|4|The battery capacity of machine should be of 220 V|
+|2|Price of the machine is to be around 3000|
+|3|The battery capacity of machine should be of 12 V|
 ### Problem definition version 1.2
-Design a automatic floor cleaning machine. The shape of the machine should be quadrilateral, in order to clean every corner.  DC motor be used in machine.Machine should have the capacity to clean per floor within 3 minutes . About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220 V.
+Design a automatic floor cleaning machine. The shape of the machine should be quadrilateral, in order to clean every corner.  DC motor be used in machine.Machine should have the capacity to clean per floor within 3 minutes . Price of the machine is to be around 3,000. The battery capacity of machine should be 12 V.
 ### 1.5 Establish Functions
 |SI No.|Functions|
 |------|---------|
@@ -47,7 +46,7 @@ Design a automatic floor cleaning machine. The shape of the machine should be qu
 |4|It should have the capacity of automatic charging|
 |5|We can control machine through remotes and smartphone apps| 
 ### Problem definition version 1.3
-Design a automatic floor cleaning machine. The shape of the machine should be quadrilateral , in order to clean every corner.  DC motor should be used in machine..Machine should have the capacity to clean per floor within 3 minutes . About 25L water should require for this machine to clean the floor. Price of the machine is to be around 25,000. The battery capacity of machine should be 220V. Machine should indicate about its completion of work through alerting an alarming. They will clean floors even when we are not at home through by operating the schedule.It should detect durt and debris while cleaning.It should have the capacity of automatic charging.We can control machine through remotes and smartphone apps
+Design a automatic floor cleaning machine. The shape of the machine should be quadrilateral , in order to clean every corner.  DC motor should be used in machine..Machine should have the capacity to clean per floor within 3 minutes . Price of the machine is to be around 3,000. The battery capacity of machine should be 12V. Machine should indicate about its completion of work through alerting an alarming. They will clean floors even when we are not at home through by operating the schedule.It should detect durt and debris while cleaning.It should have the capacity of automatic charging.We can control machine through remotes and smartphone apps
 # 2 Conceptual Design and Product Architecture
 ## 2.1 Establishing Functions
 ### Table 1 : List of identified functions 
