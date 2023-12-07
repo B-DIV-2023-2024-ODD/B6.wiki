@@ -26,7 +26,7 @@ Density of plastic=1Kg/m^3
 
    Weight =0.0000768*2.71
 
-          =  0.181Kg
+          =  0.2081Kg
 
 3) Diameter of wheel= 0.018
 
@@ -39,29 +39,29 @@ Density of plastic=1Kg/m^3
    Weight = 1*0.509
 
           =0.509
-   Therefore weight of 2 wheels=0.509*2
+   Therefore weight of 4 wheels=0.509*4
 
-                               =1.018Kg
+                               =2.036Kg
 
-Total weight =1.7073+0.181+1.010
+Total weight =1.7073+2.036+0.2081
 
-             =2.9063Kg
+             =3.9514Kg
 
 Total force= Coefficient of friction *mass
 
-           = 0.2*2.9063
+           = 0.2*3.951*9.8
 
-           =0.58126
+           =7.743
            
 Torque= Force*displacement
 
-       = 0.58126*0.039
+       = 7.743*0.039
 
-       =0.0226Nm
+       =0.3019Nm
 
-       =0.0226/9.8*100
+       =0.3019/9.8*100
 
-       =0.2306Kg/m
+       =3.08Kg/m
 
 
 
