@@ -96,6 +96,48 @@ f847c5adb)
 |Score(+)||15||12|28|
 |Score(-)||9||20|12|
 |Total||6||-8|16|
+## Justification of the scores given
+|Design no.|Objectives|Score allocated|Justification|
+|-----|-----|----|----|
+|1|Power cosumption|6|High power consumption|
+||Ease of use|8|It can be easily used|
+||portability|8|It is portable|
+||Maintenance|9|High maintenance|
+||Cost|5|Expensive|
+|2|Power cosumption|7|Low power consumption|
+||Ease of use|4|It cannot be easily used|
+||portability|5|it is not much portable|
+||Maintenance|8|High maintenence|
+||Cost|8|Low cost|
+|3|Power cosumption|8|Low power consumption|
+||Ease of use|4|It cannot be easily used|
+||portability|5|it is not much portable|
+||Maintenance|6|Low maintenence|
+||Cost|6|Affordable cost|
+|4|Power cosumption||Datum|
+||Ease of use||Datum|
+||portability||Datum|
+||Maintenance||Datum|
+||Cost||Datum|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+|Low cost|
 
 
 
