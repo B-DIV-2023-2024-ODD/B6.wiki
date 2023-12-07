@@ -137,7 +137,7 @@ f847c5adb)
 
 
 
-|Low cost|
+
 
 
 
