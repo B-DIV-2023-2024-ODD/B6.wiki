@@ -14,4 +14,6 @@
 
 
 ## Circuit Diagram
-![circuit diagram](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/d71d798f-4061-4699-b7e3-599a282c9b23)
+![1234 - Copy](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/c479d959-f038-4ce0-ad9f-8a75dfbc0c86)
+
+
