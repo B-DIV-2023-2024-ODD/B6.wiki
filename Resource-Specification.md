@@ -62,6 +62,13 @@ Torque= Force*displacement
        =0.3019/9.8*100
 
        =3.08Kg/m
+power 
+
+Arduino voltage=5V
+current = 200mA*2
+        =400mA
+Power= 5*400*10^3
+     =2W
 
 
 
