@@ -85,6 +85,17 @@ f847c5adb)
 ![WhatsApp Image 2023-10-20 at 20 27 35_89c270db](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/6789c7a2-dfbc-4cc2-9fb4-da0b18f197d0)
 ## 2.63 Concept 3
 ![WhatsApp Image 2023-10-19 at 13 15 07_c15fcb63](https://github.com/B-DIV-2023-2024-ODD/B6/assets/145670219/29c008ce-1cd3-4a2c-8b83-6befae0a756e)
+## Pugh chart
+|Design objective|weight|Design 1|Design 2|Design 3|Design 4|
+|----------|------|-----|-----|----|---|
+|Safety|9|-|Datum|-|+|
+|Ease of use|3|+|Datum|-|+|
+|Probability|5|+|Datum|+|-|
+|Use of standard parts|8|0|Datum|-|++|
+|Cost|7|+|Datum|+|-|
+|Score(+)||15||12|28|
+|Score(-)||9||20|12|
+|Total||6||-8|16|
 
 
 
